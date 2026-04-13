@@ -1,7 +1,7 @@
 import random
 import time
 
-print("Hi human 🙋‍♀️,\n")
+print("Hi human 🙋‍♀️,")
 time.sleep(1)
 
 print("This is Codecrusher, your computer opponent. 🤖\n")
