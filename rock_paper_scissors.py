@@ -1,5 +1,3 @@
-# rough code
-
 import random
 import time
 
