@@ -82,7 +82,7 @@ if user_count > computer_count:
 elif user_count < computer_count:
     print(f"You lost with a score of {user_count} - {computer_count}\n")
 
-if user_count == computer_count:
+elif user_count == computer_count:
     print(
         f"The match is a draw with a score of {user_count} - {computer_count}\n")
     
